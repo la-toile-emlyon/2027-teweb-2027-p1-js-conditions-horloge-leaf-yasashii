@@ -15,11 +15,15 @@ function changeBackgroundByTime() {
    // CONDITIONS À ÉCRIRE ICI !!
    
 
-      if (currentHour >= 6 && currentHour <= 12) { body.classList.add('morning');}
-         else if (currentHour >= 12 && currentHour <= 17) {body.classList.add('afternoon');}
-         else if (currentHour >= 18 &&currentHour <= 24 ) { body.classList.add('evening'); }
-         else  (currentHour >= 0 && currentHour <= 6 ) { body.classList.add('night');}
-   }
+      if (currentHour >= 6 && currentHour < 12) { 
+         body.classList.add('morning');}
+         else if (currentHour >= 12 && currentHour < 17) {
+            body.classList.add('afternoon');}
+         else if (currentHour >= 18 &&currentHour < 24 ) { 
+            body.classList.add('evening'); }
+         else  { 
+            body.classList.add('night');}
+}
 
 
 
